@@ -5,13 +5,13 @@
 class Deadletter < Formula
   desc "Local-first message observability — SMTP, Kafka, Redis, webhooks in one binary"
   homepage "https://github.com/peixotomdb/deadletter"
-  version "3.9.2"
+  version "3.9.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/deadletter-engine/homebrew-deadletter/releases/download/v3.9.2/deadletter_3.9.2_darwin_amd64.tar.gz"
-      sha256 "8b8ebe29d6bff3dbbc11ef50205236853f73aeebad013559006470f2ff80bc4e"
+      url "https://github.com/deadletter-engine/homebrew-deadletter/releases/download/v3.9.3/deadletter_3.9.3_darwin_amd64.tar.gz"
+      sha256 "83021625875055e8f4415a5500bcbfa76657076a0e25ab5c4d40ea129c63404e"
 
       define_method(:install) do
         bin.install "deadletter"
@@ -22,8 +22,8 @@ class Deadletter < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/deadletter-engine/homebrew-deadletter/releases/download/v3.9.2/deadletter_3.9.2_darwin_arm64.tar.gz"
-      sha256 "40f345feac13c8d5328fdf2e59a27bbbb6b0c8ae7b8c2e0ab377c3755b7baf35"
+      url "https://github.com/deadletter-engine/homebrew-deadletter/releases/download/v3.9.3/deadletter_3.9.3_darwin_arm64.tar.gz"
+      sha256 "d2a5d05a5d08dec1ac9987b5351284c18a80deb48e1a9a2c36d065452e6439c4"
 
       define_method(:install) do
         bin.install "deadletter"
@@ -37,8 +37,8 @@ class Deadletter < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/deadletter-engine/homebrew-deadletter/releases/download/v3.9.2/deadletter_3.9.2_linux_amd64.tar.gz"
-      sha256 "ce062bd988bcd642b79e54670d68bff080c9b37ea745a935d1b0b5adff62019f"
+      url "https://github.com/deadletter-engine/homebrew-deadletter/releases/download/v3.9.3/deadletter_3.9.3_linux_amd64.tar.gz"
+      sha256 "7a527c64b707def87dd97fcfc6a2c8a624dbfe1c0118397567e0a29e7392f17c"
       define_method(:install) do
         bin.install "deadletter"
         bin.install "deadletterctl" if File.exist?("deadletterctl")
@@ -48,8 +48,8 @@ class Deadletter < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/deadletter-engine/homebrew-deadletter/releases/download/v3.9.2/deadletter_3.9.2_linux_arm64.tar.gz"
-      sha256 "081b2422181d5d5db4e65dadf0c64f400cbe23963021eef753fc91be6a234f04"
+      url "https://github.com/deadletter-engine/homebrew-deadletter/releases/download/v3.9.3/deadletter_3.9.3_linux_arm64.tar.gz"
+      sha256 "e162ade169c1b543d4a4db46f078627c574d511eb5d601ed2a9f5189ab375f4d"
       define_method(:install) do
         bin.install "deadletter"
         bin.install "deadletterctl" if File.exist?("deadletterctl")
